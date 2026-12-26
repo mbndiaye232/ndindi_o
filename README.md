@@ -90,7 +90,7 @@ bouteille flotte sur la carte, sans cadre ni fond, avec une simple ombre portée
 
 | Fichier | Format | Source | Hauteur d'affichage |
 |---|---|---|---|
-| `produit-330.png` | 330 ml | `videaos/format 330 ML.mp4`, image 253, détouré à la main, teinte du fond corrigée | 190 px |
+| `produit-330.png` | 330 ml | photo détourée fournie par la marque (2026-12-26) | 190 px |
 | `produit-350.png` | 350 ml | `images/New/petit modele.png` | 200 px |
 | `produit-15l.png` | 1,5 L | `images/New/modele moyen.png` | 325 px |
 | `produit-10l.png` | 10 L | `images/New/bouteille 10L OK.png` | 400 px |
