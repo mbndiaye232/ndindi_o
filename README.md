@@ -11,7 +11,7 @@ aucun build, aucune dépendance à installer, déployable tel quel.
 /
 ├── index.html            Accueil
 ├── notre-eau.html        La source, l'histoire, le process en 6 étapes
-├── nos-formats.html      350 ml · 1,5 L · 10 L + guide d'usage + conservation
+├── nos-formats.html      330 ml · 350 ml · 1,5 L · 10 L + guide d'usage + conservation
 ├── engagement.html       Durabilité, santé, ancrage local, chantiers en cours
 ├── distribution.html     Dépôts, logistique, programme revendeurs (+ formulaire)
 ├── mediatheque.html      Vidéo, galerie filtrable avec lightbox
@@ -85,11 +85,12 @@ nombre de points de vente) n'a été publié.
 
 ## Cartes de format — packshots détourés
 
-Les trois cartes utilisent des packshots **détourés** fournis par la marque : la
+Les cartes utilisent des packshots **détourés** fournis par la marque : la
 bouteille flotte sur la carte, sans cadre ni fond, avec une simple ombre portée.
 
 | Fichier | Format | Source | Hauteur d'affichage |
 |---|---|---|---|
+| `produit-330.png` | 330 ml | `videaos/format 330 ML.mp4`, image 253, détouré à la main, teinte du fond corrigée | 190 px |
 | `produit-350.png` | 350 ml | `images/New/petit modele.png` | 200 px |
 | `produit-15l.png` | 1,5 L | `images/New/modele moyen.png` | 325 px |
 | `produit-10l.png` | 10 L | `images/New/bouteille 10L OK.png` | 400 px |
